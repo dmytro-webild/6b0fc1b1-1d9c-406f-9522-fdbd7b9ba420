@@ -44,44 +44,15 @@ export default function Layout() {
           description="Top-rated house and office cleaning services across the Austin area. Call (830) 385-8277 today for a free cleaning quote."
           columns={[
             {
-              title: "Navigation",
-              items: [
-                {
-                  label: "Cleaning Services",
-                  href: "#services"
-                },
-                {
-                  label: "Common Questions",
-                  href: "#faq"
-                },
-                {
-                  label: "Customer Reviews",
-                  href: "#testimonial"
-                },
-                {
-                  label: "Request Quote",
-                  href: "#contact"
-                }
-              ]
-            },
-            {
               title: "Contact",
               items: [
                 {
                   label: "(830) 385-8277",
-                  href: "tel:830) 385-8277"
-                },
-                {
-                  label: "info@advancedcleaningtx.com",
-                  href: "mailto:info@advancedcleaningtx.com"
+                  href: "tel:+18303858277"
                 },
                 {
                   label: "Austin, TX",
                   href: "#contact"
-                },
-                {
-                  label: "Call for Quote",
-                  href: "tel:830) 385-8277"
                 }
               ]
             },
